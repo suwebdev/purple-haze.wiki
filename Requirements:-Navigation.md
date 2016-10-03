@@ -7,8 +7,8 @@ These requirements will describe necessary Navigation features of the site in or
 
 Navigation will include the following elements: 
 
+* Main - Home page of site. The content is one poem randomly generated upon refresh. The footer of the page will include social media links to share the poem. 
 * Bio - Link to biography page of featured poet. 
 * Featured - Link to 5 featured poems, also default home page for site.
 * Media - Page with twitter feed, tweets about poet. 
-* Archive - Page with poem titles organized by year and or project name/ book. 
-* Search - Search input field within navigation header for user to input a string of words. Search will return a result page with poems found based on the string of words the user entered.
+* Search - Search input field within navigation header for user to input a string of words. Search will return a result page with poems found based on the string of words the user entered. When user clicks on a poem that returns in search they will be lead to seperate page with that poem. The footer will include social media links identical to functionality on "main" page.
