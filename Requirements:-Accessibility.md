@@ -2,7 +2,7 @@
 
 **Requirement Set Name:** Accessibility
 
-**Description:** PDG aim's to be a fully accessible implementation on both desktop and mobile platforms. Since poetry is often used in education, we feel that it's important to be fully 508 compliant to meet the level of demand that publicly funded schools and universities face. Further we also intend to be WCAG 2.0 guideline compliant so that our users have the best experience. Meeting WCAG 2.0 standards also means that we honor the accessibility standards that are becoming increasingly more strict around the world. 
+**Description:** PDG aim's to be a fully accessible implementation on both desktop and mobile platforms. Since poetry is often used in education, we feel that it's important to be fully [508 compliant](https://www.section508.gov/) to meet the level of demand that publicly funded schools and universities face. Further we also intend to be [WCAG 2.0 guideline](https://www.w3.org/WAI/intro/wcag) compliant so that our users have the best experience. Meeting WCAG 2.0 guidelines also means that we honor the accessibility standards that are becoming increasingly more strict around the world. 
 
 While not required by 508 or WCAG 2.0, the site will also feature audio narrations of poems being read to better enhance the user experience. This will be of great benefit to people who normally rely on the robotic screen reader voice, and will greatly enhance the overall user experience for our entire audience. 
 
