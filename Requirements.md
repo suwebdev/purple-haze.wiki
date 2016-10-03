@@ -12,6 +12,7 @@ Want to contribute? Thanks! Use the [[Requirements Template | requirements-templ
 
 **Requirements Documents:**
 
+* [Requirements: Content](https://github.com/suwebdev/purple-haze/wiki/Requirements:-Content)
 * [[Server Requirements | server-requirements]]
 
 ## User Stories
