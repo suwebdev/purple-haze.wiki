@@ -1,4 +1,4 @@
-**Requirement Set Name:** Requirements: Server
+**Requirement Set Name:** Server
 
 **Description:**
 
