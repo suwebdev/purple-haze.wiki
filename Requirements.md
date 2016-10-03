@@ -15,6 +15,8 @@ Want to contribute? Thanks! Use the [[Requirements Template | requirements-templ
 * [Requirements: Accessibility](https://github.com/suwebdev/purple-haze/wiki/Requirements:-Accessibility) 
 * [Requirements: Content](https://github.com/suwebdev/purple-haze/wiki/Requirements:-Content)
 * [Requirements: Server](https://github.com/suwebdev/purple-haze/wiki/Requirements:-Server)
+* [Requirements: Navigation](https://github.com/suwebdev/purple-haze/wiki/Requirements:-Navigation)
+* [Requirements: Amazon Integration](https://github.com/suwebdev/purple-haze/wiki/Requirements:-Amazon-Integration)
 
 ## User Stories
 Please use the User Story Template to submit user stories and link them here.
