@@ -3,8 +3,8 @@
 **Estimated Size:** ???
 
 **Acceptance Criteria:**
-*Alt tags are used for all images, with short, simple descriptions that are not redundant to text that appears on the page.
-*Alt tags are left blank (example: alt="") if proper image context is written within the page near the image
+* Alt tags are used for all images, with short, simple descriptions that are not redundant to text that appears on the page.
+* Alt tags are left blank (example: alt="") if proper image context is written within the page near the image
 
 Guide to help us do this is at http://webaim.org/techniques/alttext/
 
