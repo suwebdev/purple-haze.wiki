@@ -19,7 +19,7 @@ Guide to help us do this is at http://webaim.org/techniques/alttext/
 * Users are able to use browser function on desktop and mobile to adjust font size.
 
 
-Story: As a user who cannot see colors, I want to be able to determine all links so that I am able to navigate the site. 
+**Story:** As a user who cannot see colors, I want to be able to determine all links so that I am able to navigate the site. 
 
 **Estimated Size:**
 
