@@ -1,6 +1,6 @@
-Story: As a screen reader user, I want to hear the text equivalent messages conveyed by all images so that I have all the same information as non-screen reader users. 
+**Story**: As a screen reader user, I want to hear the text equivalent messages conveyed by all images so that I have all the same information as non-screen reader users. 
 
-Estimated Size: ???
+**Estimated Size:** ???
 
 Acceptance Criteria:
 
