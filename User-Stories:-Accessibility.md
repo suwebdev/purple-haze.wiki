@@ -36,3 +36,5 @@ Guide to help do this is at: [http://webaim.org/blog/wcag-2-0-and-link-colors/](
 **Estimated Size:** 
 
 **Acceptance Criteria:**  
+* Provide a link to a transcript of all spoken audio near the audio source
+* Provide embedded captions to any spoken audio in any video or presentation 
