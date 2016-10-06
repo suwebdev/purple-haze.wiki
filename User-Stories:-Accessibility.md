@@ -24,7 +24,12 @@ Guide to help us do this is at http://webaim.org/techniques/alttext/
 **Estimated Size:**
 
 **Acceptance Criteria:** 
+To meet WCAG 2.0 AA rating we must use the following color guidelines: 
+* A 4.5:1 contrast between the non-link text color and the background.
+* A 4.5:1 contrast between the link text color and the background.
+* A 3:1 contrast between the link text color and the surrounding non-link text color.
 
+Guide to help do this is at: [http://webaim.org/blog/wcag-2-0-and-link-colors/](http://webaim.org/blog/wcag-2-0-and-link-colors/)
 
 **Story:** As a hearing-impaired user, I want access to a transcript of any spoken audio so that I don't miss any information.
 
