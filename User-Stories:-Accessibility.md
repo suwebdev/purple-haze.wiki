@@ -9,11 +9,14 @@
 Guide to help us do this is at http://webaim.org/techniques/alttext/
 
 
-**Story:** As a user with low vision, I want to have the option to make the font larger so I can read it more easily. 
+**Story:** As a user with low vision, I want to be able to see reasonably sized font and have the option to make the font larger so I can read it more easily. 
 
 **Estimated Size:** 
 
 **Acceptance Criteria:** 
+* Font is placed in easy to read font sizes and styles.
+* Font is not layered into images that are not resizable.
+* Users are able to use browser function on desktop and mobile to adjust font size.
 
 
 Story: As a user who cannot see colors, I want to be able to determine all links so that I am able to navigate the site. 
