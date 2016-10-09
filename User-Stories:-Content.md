@@ -1,4 +1,4 @@
-###Story: 
+##Story: 
 > As a poetry reader, I want to browse for poems, so that I can easily and quickly find works to read that are interesting to me.
 
 **Estimated Size**: 5
@@ -12,9 +12,9 @@
 
 * The user can successfully find poems with a search function that generates a list of results. 
 
-* Users can assess some basic qualities of the poem by reading the search tags. 
+* Users can assess some basic qualities of the poem by reading the search tags.
 
-###Story: 
+##Story: 
 >As a social technology user, I want to share poems online, so that I can show my favorite poems to friends and colleagues.
 
 **Estimated Size**: 4
@@ -24,7 +24,7 @@
 * Users can copy working links to share outside of social media (email, sms, messenger, etc.). 
 * Friends of the user can successfully link back to the poem on our website from users post.
 
-###Story: 
+##Story: 
 >As a fan of the poet, I want to find biographic information, so that I can learn more about the poet.
 
 **Estimated Size**: 3
@@ -33,7 +33,7 @@
 * The user quickly locate the biography page.
 * Users can access a multimedia page that relevantly describes the poet's life and work.
 
-###Story: 
+##Story: 
 >As a person who is new to the poet's work, I want to read popular poems, so that I can be introduced to their work.
 
 **Estimated Size**: 3
