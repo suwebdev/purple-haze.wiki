@@ -1,27 +1,43 @@
 ###Story: 
-> As a poetry consumer, I want to browse poems, so that I can easily and quickly find poems to read that are interesting to me.
+> As a poetry reader, I want to browse for poems, so that I can easily and quickly find works to read that are interesting to me.
 
-**Estimated Size**: size
+**Estimated Size**: 5
 
 **Acceptance Criteria**:
+
+* Users can successfully navigate the poetry archive while indexing poems:
+ * alphabetically by _title_ 
+ * chronologically by _publishing date_  
+ * _search tag_ (brief descriptor)
+
+* The user can successfully find poems with a search function that generates a list of results. 
+
+* Users can assess some basic qualities of the poem by reading the search tags. 
 
 ###Story: 
->As a fan of the poet, I want to find biographic information, so that I can learn more about the poet's life and work.
+>As a social technology user, I want to share poems online, so that I can show my favorite poems to friends and colleagues.
 
-**Estimated Size**: size
+**Estimated Size**: 4
 
-**Acceptance Criteria**:
-
-###Story: 
->As a person who is new to the poet's work, I want to read popular poems, so that I can have a relevant introduction to their work.
-
-**Estimated Size**: size
-
-**Acceptance Criteria**:
+**Acceptance Criteria**: 
+* Users can successfully generate a post to a [required social media site](https://github.com/suwebdev/purple-haze/wiki/Requirements:-Content) that embeds a link to their selected poem in the post.
+* Users can copy working links to share outside of social media (email, sms, messenger, etc.). 
+* Friends of the user can successfully link back to the poem on our website from users post.
 
 ###Story: 
->As a social media user, I want to share poems on social media outlets, so that I can show my favorite poems to friends and colleagues.
+>As a fan of the poet, I want to find biographic information, so that I can learn more about the poet.
 
-**Estimated Size**: size
+**Estimated Size**: 3
 
 **Acceptance Criteria**:
+* The user quickly locate the biography page.
+* Users can access a multimedia page that relevantly describes the poet's life and work.
+
+###Story: 
+>As a person who is new to the poet's work, I want to read popular poems, so that I can be introduced to their work.
+
+**Estimated Size**: 3
+
+**Acceptance Criteria**:
+* Users can quickly successfully find a list of featured poems on the website. 
+* Users can access brief and clear summary describing the poems relevance. 
