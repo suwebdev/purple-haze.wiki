@@ -1,6 +1,6 @@
 **Story**: As a screen reader user, I want to hear the text equivalent messages conveyed by all images so that I have all the same information as non-screen reader users. 
 
-**Estimated Size:** 1
+**Estimated Size:** Small
 
 **Acceptance Criteria:**
 * Alt tags are used for all images, with short, simple descriptions that are not redundant to text that appears on the page.
@@ -11,7 +11,7 @@ Guide to help us do this is at http://webaim.org/techniques/alttext/
 
 **Story:** As a user with low vision, I want to be able to see reasonably sized font and have the option to make the font larger so I can read it more easily. 
 
-**Estimated Size:** 3
+**Estimated Size:** Medium
 
 **Acceptance Criteria:** 
 * Font is placed in easy to read font sizes and styles.
@@ -21,7 +21,7 @@ Guide to help us do this is at http://webaim.org/techniques/alttext/
 
 **Story:** As a user who cannot see colors, I want to be able to determine all links so that I am able to navigate the site. 
 
-**Estimated Size:** 2
+**Estimated Size:** Small
 
 **Acceptance Criteria:** 
 To meet WCAG 2.0 AA rating we must use the following color guidelines: 
@@ -33,7 +33,7 @@ Guide to help do this is at: [http://webaim.org/blog/wcag-2-0-and-link-colors/](
 
 **Story:** As a hearing-impaired user, I want access to a transcript of any spoken audio so that I don't miss any information.
 
-**Estimated Size:** 5
+**Estimated Size:** Large
 
 **Acceptance Criteria:**  
 * Provide a link to a transcript of all spoken audio near the audio source
