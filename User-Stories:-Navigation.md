@@ -1,7 +1,7 @@
 
-**Story:** As a <USER TYPE>, I want to <ACTION>, so that <REASON>.
+**Story:** As an impatient user, I want to be able to toggle in between search views and poetry reading views quickly.
 
-**Estimated Size:** size
+**Estimated Size:** ?
 
 **Acceptance Criteria:**
 
