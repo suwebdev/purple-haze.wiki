@@ -25,6 +25,26 @@
 * Friends of the user can successfully link back to the poem on our website from users post.
 
 ##Story: 
+>As a social technology user and fan of the poet, I want to view a feed of social media posts about this poet.
+
+**Estimated Size**: 3
+
+**Acceptance Criteria**: 
+* Users can view a feed from various [social media sites](https://github.com/suwebdev/purple-haze/wiki/Requirements:-Content) that contain references to the poet or her works.
+* Users can click a link to share or re-tweet the posts using their own social media accounts.
+* Users can copy working links to share outside of social media (email, sms, messenger, etc.). 
+
+##Story: 
+>As a social media user and fan of the poet, I want to view the poet's social media posts.
+
+**Estimated Size**: 3
+
+**Acceptance Criteria**: 
+* Users can view a feed from various [social media sites](https://github.com/suwebdev/purple-haze/wiki/Requirements:-Content) that contains the poet's social media posts.
+* Users can click a link to share or re-tweet the posts using their own social media accounts.
+* Users can copy working links to share outside of social media (email, sms, messenger, etc.). 
+
+##Story: 
 >As a fan of the poet, I want to find biographic information, so that I can learn more about the poet.
 
 **Estimated Size**: 3
@@ -34,7 +54,7 @@
 * Users can access a multimedia page that relevantly describes the poet's life and work.
 
 ##Story: 
->As a person who is new to the poet's work, I want to read popular poems, so that I can be introduced to their work.
+>As a person who is new to the poet's work, I want to read popular/randomly selected poems, so that I can be introduced to their work.
 
 **Estimated Size**: 3
 
