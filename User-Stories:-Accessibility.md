@@ -1,6 +1,7 @@
 **Story**: As a screen reader user, I want to hear the text equivalent messages conveyed by all images so that I have all the same information as non-screen reader users. 
 
-**Estimated Size:** Small
+**Estimated Size:** 
+Luke:Small
 
 **Acceptance Criteria:**
 * Alt tags are used for all images, with short, simple descriptions that are not redundant to text that appears on the page.
@@ -11,7 +12,8 @@ Guide to help us do this is at http://webaim.org/techniques/alttext/
 
 **Story:** As a user with low vision, I want to be able to see reasonably sized font and have the option to make the font larger so I can read it more easily. 
 
-**Estimated Size:** Medium
+**Estimated Size:**
+Luke: Medium
 
 **Acceptance Criteria:** 
 * Font is placed in easy to read font sizes and styles.
