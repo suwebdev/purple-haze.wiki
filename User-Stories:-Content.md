@@ -1,7 +1,7 @@
 ##Story: 
 > As a poetry reader, I want to browse for poems, so that I can easily and quickly find works to read that are interesting to me.
 
-**Estimated Size**: KW-Large LW-Large 
+**Estimated Size**: KW-Large LW-Large MO-Large
 
 **Acceptance Criteria**:
 
@@ -17,7 +17,7 @@
 ##Story: 
 >As a social technology user, I want to share poems online, so that I can show my favorite poems to friends and colleagues.
 
-**Estimated Size**: KW-Medium LW-Medium
+**Estimated Size**: KW-Medium LW-Medium MO-Medium
 
 **Acceptance Criteria**: 
 * Users can successfully generate a post to a [required social media site](https://github.com/suwebdev/purple-haze/wiki/Requirements:-Content) that embeds a link to their selected poem in the post.
@@ -47,7 +47,7 @@
 ##Story: 
 >As a fan of the poet, I want to find biographic information, so that I can learn more about the poet.
 
-**Estimated Size**: KW-Medium LW-Medium
+**Estimated Size**: KW-Medium LW-Medium MO-Medium
 
 **Acceptance Criteria**:
 * The user quickly locate the biography page.
@@ -56,7 +56,7 @@
 ##Story: 
 >As a person who is new to the poet's work, I want to read popular/randomly selected poems, so that I can be introduced to their work.
 
-**Estimated Size**: KW-Medium LW-Medium
+**Estimated Size**: KW-Medium LW-Medium MO-Medium
 
 **Acceptance Criteria**:
 * Users can quickly successfully find a list of featured poems on the website. 
