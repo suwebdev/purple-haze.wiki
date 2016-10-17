@@ -1,7 +1,7 @@
 
 **Story:** As an impatient user, I want to be able to toggle in between search views and poetry reading views quickly.
 
-**Estimated Size:** Large
+**Estimated Size:** Large LW-Large
 
 **Acceptance Criteria:**
 
@@ -13,7 +13,7 @@
 
 **Story:** As an curious user, I would like to learn more about the featured poet. 
 
-**Estimated Size:** Small
+**Estimated Size:** Small LW-Small
 
 **Acceptance Criteria:**
 
@@ -24,7 +24,7 @@
 
 **Story:** As an interactive user, I want to be able to share poetry I like with one simple click.
 
-**Estimated Size:** Medium
+**Estimated Size:** Medium LW-Small
 
 **Acceptance Criteria:**
 
@@ -36,7 +36,7 @@
 
 **Story:** As an fervent user, I want to be able to browse the site in a more organized, less random way. 
 
-**Estimated Size:** Medium
+**Estimated Size:** Medium LW-Medium
 
 **Acceptance Criteria:**
 
