@@ -1,7 +1,7 @@
 ##Story: 
 >As a bibliophile and poetry-lover, when I read a poem on this website, I want to know what book the poem is published in, so that I can quickly and easily find and buy the book on Amazon.
 
-**Estimated Size:** 3
+**Estimated Size:** Medium
 
 **Acceptance Criteria:**
 
@@ -13,7 +13,7 @@
 ##Story: 
 >As a fan of the poet and a bibliophile, I want the biography page to list several different biographical books about the poet, so that I can quickly and easily find and buy the poet's biography books on Amazon.
 
-**Estimated Size:** 2
+**Estimated Size:** Small
 
 **Acceptance Criteria:**
 
