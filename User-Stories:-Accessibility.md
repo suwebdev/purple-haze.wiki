@@ -41,7 +41,7 @@ Guide to help do this is at: [http://webaim.org/blog/wcag-2-0-and-link-colors/](
 
 **Estimated Size:**
 
-Luke - Large
+Luke: Large
 
 **Acceptance Criteria:**  
 * Provide a link to a transcript of all spoken audio near the audio source
