@@ -1,4 +1,4 @@
-**Story**: As a screen reader user, I want to hear the text equivalent messages conveyed by all images so that I have all the same information as non-screen reader users. 
+**Story 1**: As a screen reader user, I want to hear the text equivalent messages conveyed by all images so that I have all the same information as non-screen reader users. 
 
 **Estimated Size:** 
 
@@ -11,7 +11,7 @@ Luke:Small MO: Medium
 Guide to help us do this is at http://webaim.org/techniques/alttext/
 
 
-**Story:** As a user with low vision, I want to be able to see reasonably sized font and have the option to make the font larger so I can read it more easily. 
+**Story 2:** As a user with low vision, I want to be able to see reasonably sized font and have the option to make the font larger so I can read it more easily. 
 
 **Estimated Size:**
 
@@ -23,7 +23,7 @@ Luke: Medium MO: Medium
 * Users are able to use browser function on desktop and mobile to adjust font size.
 
 
-**Story:** As a user who cannot see colors, I want to be able to determine all links so that I am able to navigate the site. 
+**Story 3:** As a user who cannot see colors, I want to be able to determine all links so that I am able to navigate the site. 
 
 **Estimated Size:** 
 
@@ -37,7 +37,7 @@ To meet WCAG 2.0 AA rating we must use the following color guidelines:
 
 Guide to help do this is at: [http://webaim.org/blog/wcag-2-0-and-link-colors/](http://webaim.org/blog/wcag-2-0-and-link-colors/)
 
-**Story:** As a hearing-impaired user, I want access to a transcript of any spoken audio so that I don't miss any information.
+**Story 4:** As a hearing-impaired user, I want access to a transcript of any spoken audio so that I don't miss any information.
 
 **Estimated Size:**
 
