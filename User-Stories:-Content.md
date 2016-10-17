@@ -27,7 +27,7 @@
 ##Story: 
 >As a social technology user and fan of the poet, I want to view a feed of social media posts about this poet.
 
-**Estimated Size**: 3
+**Estimated Size**: MO-medium
 
 **Acceptance Criteria**: 
 * Users can view a feed from various [social media sites](https://github.com/suwebdev/purple-haze/wiki/Requirements:-Content) that contain references to the poet or her works.
@@ -37,7 +37,7 @@
 ##Story: 
 >As a social media user and fan of the poet, I want to view the poet's social media posts.
 
-**Estimated Size**: 3
+**Estimated Size**: MO-medium
 
 **Acceptance Criteria**: 
 * Users can view a feed from various [social media sites](https://github.com/suwebdev/purple-haze/wiki/Requirements:-Content) that contains the poet's social media posts.
