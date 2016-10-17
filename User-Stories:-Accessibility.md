@@ -2,7 +2,7 @@
 
 **Estimated Size:** 
 
-Luke:Small
+Luke:Small MO: Small
 
 **Acceptance Criteria:**
 * Alt tags are used for all images, with short, simple descriptions that are not redundant to text that appears on the page.
@@ -15,7 +15,7 @@ Guide to help us do this is at http://webaim.org/techniques/alttext/
 
 **Estimated Size:**
 
-Luke: Medium
+Luke: Medium MO: Medium
 
 **Acceptance Criteria:** 
 * Font is placed in easy to read font sizes and styles.
@@ -27,7 +27,7 @@ Luke: Medium
 
 **Estimated Size:** 
 
-Luke: Small
+Luke: Small MO: Small
 
 **Acceptance Criteria:** 
 To meet WCAG 2.0 AA rating we must use the following color guidelines: 
@@ -41,7 +41,7 @@ Guide to help do this is at: [http://webaim.org/blog/wcag-2-0-and-link-colors/](
 
 **Estimated Size:**
 
-Luke: Large
+Luke: Large MO: Large
 
 **Acceptance Criteria:**  
 * Provide a link to a transcript of all spoken audio near the audio source
