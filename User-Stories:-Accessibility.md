@@ -2,7 +2,7 @@
 
 **Estimated Size:** 
 
-Luke:Small MO: Small
+Luke:Small MO: Medium
 
 **Acceptance Criteria:**
 * Alt tags are used for all images, with short, simple descriptions that are not redundant to text that appears on the page.
