@@ -3,6 +3,8 @@
 
 **Estimated Size:** MO: Medium
 
+**Priority** KW-Could
+
 **Acceptance Criteria:**
 
 * The featured poem page, and poem archive page, lists the citation of the book where each poem is published, including the book title, description, Amazon average user rating, and images of book cover.
@@ -13,7 +15,9 @@
 ##Story: 
 >As a fan of the poet and a bibliophile, I want the biography page to list several different biographical books about the poet, so that I can quickly and easily find and buy the poet's biography books on Amazon.
 
-**Estimated Size:** MO: Small
+**Estimated Size:** MO: Small KW-Small
+
+**Priority** KW-Should
 
 **Acceptance Criteria:**
 
