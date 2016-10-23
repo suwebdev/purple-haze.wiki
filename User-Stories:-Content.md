@@ -3,6 +3,8 @@
 
 **Estimated Size**: KW-Large LW-Large MO-Large
 
+**Priority**: KW-Must
+
 **Acceptance Criteria**:
 
 * Users can successfully navigate the poetry archive while indexing poems:
@@ -19,6 +21,8 @@
 
 **Estimated Size**: KW-Medium LW-Medium MO-Medium
 
+**Priority**: KW-Should
+
 **Acceptance Criteria**: 
 * Users can successfully generate a post to a [required social media site](https://github.com/suwebdev/purple-haze/wiki/Requirements:-Content) that embeds a link to their selected poem in the post.
 * Users can copy working links to share outside of social media (email, sms, messenger, etc.). 
@@ -27,7 +31,9 @@
 ##Story: 
 >As a social technology user and fan of the poet, I want to view a feed of social media posts about this poet.
 
-**Estimated Size**: MO-medium LW-medium
+**Estimated Size**: MO-medium LW-medium KW-medium
+
+**Priority**: KW-Could
 
 **Acceptance Criteria**: 
 * Users can view a feed from various [social media sites](https://github.com/suwebdev/purple-haze/wiki/Requirements:-Content) that contain references to the poet or her works.
@@ -37,7 +43,9 @@
 ##Story: 
 >As a social media user and fan of the poet, I want to view the poet's social media posts.
 
-**Estimated Size**: MO-medium LW-medium
+**Estimated Size**: MO-medium LW-medium KW-medium
+
+**Priority**: KW-Should
 
 **Acceptance Criteria**: 
 * Users can view a feed from various [social media sites](https://github.com/suwebdev/purple-haze/wiki/Requirements:-Content) that contains the poet's social media posts.
@@ -49,6 +57,8 @@
 
 **Estimated Size**: KW-Medium LW-Medium MO-Medium
 
+**Priority**: KW-Should 
+
 **Acceptance Criteria**:
 * The user quickly locate the biography page.
 * Users can access a multimedia page that relevantly describes the poet's life and work.
@@ -57,6 +67,8 @@
 >As a person who is new to the poet's work, I want to read popular/randomly selected poems, so that I can be introduced to their work.
 
 **Estimated Size**: KW-Medium LW-Medium MO-Medium
+
+**Priority**: KW-Could
 
 **Acceptance Criteria**:
 * Users can quickly successfully find a list of featured poems on the website. 
